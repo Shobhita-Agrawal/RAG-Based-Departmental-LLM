@@ -1,4 +1,3 @@
 # rag-eval-crsr
 
-Maintianed by Radman S and Ajay B
-
+Company Wide Rag AI Intern Project.
