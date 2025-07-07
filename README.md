@@ -34,7 +34,7 @@ Intermediary Step: ```chmod +x api_start.sh openweb_start.sh```
 
 Step 4: Make sure your python environment is active before you run the following:
 
-If you are on a system that supports .sh (bash scripts) simply execute the two files (order is not important) ```api_start/sh``` and ```openweb_start.sh``` **THESE SCRIPTS MUST BE RUNNING CONCURRENTLY**
+If you are on a system that supports .sh (bash scripts) simply execute the two files (order is not important) ```api_start.sh``` and ```openweb_start.sh``` **THESE SCRIPTS MUST BE RUNNING CONCURRENTLY**
 
 If you are not using a bash system (Windows and or Mac):
 
