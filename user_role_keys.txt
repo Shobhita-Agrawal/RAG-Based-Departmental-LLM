@@ -1,0 +1,38 @@
+PRODUCT_ENGINEERING
+
+Base User
+key = PRODUCT_ENGINEERING-observer
+
+Mid User
+key = PRODUCT_ENGINEERING-user
+
+High User
+key = PRODUCT_ENGINEERING-admin
+
+--------------------------------------
+
+IT
+
+Base User
+key = IT-observer
+
+Mid User
+key = IT-user
+
+High User
+key = IT-admin
+
+
+
+--------------------------------------
+
+MARKETING
+
+Base User
+key = MARKETING-observer
+
+Mid User
+key = MARKETING-user
+
+High User
+key = MARKETING-admin

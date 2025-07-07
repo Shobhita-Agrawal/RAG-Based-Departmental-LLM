@@ -1,0 +1,13 @@
+ADMIN:
+
+User: Corsair
+Email: radman.shahbazkhan@corsair.com
+Pass: Corsair2025
+
+
+Systems:
+
+	Sr. Manager:
+		user: Systems Team Sr. Manager
+		email: systemsteam@corsair.com
+		pass: system
